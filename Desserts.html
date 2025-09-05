@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desserts App</title>
+  <link rel="stylesheet" href="Desserts.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Story+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <center>
+    <div class="header">     
+        <h1>Desserts</h1>
+    </div>
+</center>
+<div class="layout">
+    <div class="grid">
+<div class="container">  
+    <div class="foodCategories">
+        <img src="w.png">
+        <center>
+        <button class="addToCart" id="addToCart1">  <i class="fa fa-shopping-cart"></i> Add to Cart</button>
+        </center>
+        <div class="desc">
+        <span>Waffle</span>
+        <h3>Waffle with Berries </h3>
+        <span id="price1">$6.50</span>
+    </div> 
+</div>
+</div>
+<div class="container">
+    <div class="foodCategories">
+
+        <img src="cremeBrulee.png">
+        <center>
+        <button class="addToCart" id="addToCart2">  <i class="fa fa-shopping-cart"></i> Add to Cart</button>
+        </center>
+        <div class="desc">
+        <span>Creme Brulee</span>
+        <h3> Vanilla Bean Creme Brulee</h3>
+        <span id="price2">$7.00</span>
+    </div> 
+</div>
+</div>
+<div class="container">
+    <div class="foodCategories">
+
+        <img src="macaron.png">
+        <center>
+        <button  class="addToCart" id="addToCart3">  <i class="fa fa-shopping-cart"></i> Add to Cart</button>
+        </center>
+        <div class="desc">
+        <span>Macaron</span>
+        <h3>Macaron Mix of Five </h3>
+        <span id="price3">$8.00</span>
+    </div> 
+</div>
+</div>
+<div class="container">
+
+    <div class="foodCategories">
+
+        <img src="Tiramisu.png">
+        <center>
+        <button class="addToCart" id="addToCart4">  <i class="fa fa-shopping-cart"></i> Add to Cart</button>
+        </center>
+        <div class="desc">
+        <span>Tiramisu</span>
+        <h3>Classic Tiramisu </h3>
+        <span id="price4">$5.50</span>
+    </div> 
+</div>
+</div>
+<div class="container">
+    <div class="foodCategories">
+
+        <img src="Baklava.png">
+        <center>
+        <button class="addToCart" id="addToCart5">  <i class="fa fa-shopping-cart"></i> Add to Cart</button>
+        </center>
+        <div class="desc">
+        <span>Baklava</span>
+        <h3>Pistachio Baklava </h3>
+        <span id="price5">$4.00</span>
+    </div> 
+</div>
+</div>
+<div class="container">
+    <div class="foodCategories">
+
+        <img src="pie.png">
+        <center>
+        <button class="addToCart" id="addToCart6">  <i class="fa fa-shopping-cart"></i> Add to Cart</button>
+        </center>
+        <div class="desc">
+        <span>pie</span>
+        <h3>Lemon Meringue pie </h3>
+        <span id="price6">$5.00</span>
+    </div> 
+</div>
+</div>
+<div class="container">
+    <div class="foodCategories">
+
+        <img src="cake.png">
+        <center>
+        <button class="addToCart" id="addToCart7">  <i class="fa fa-shopping-cart"></i> Add to Cart</button>
+        </center>
+        <div class="desc">
+        <span>Cake</span>
+        <h3>Red Velvet Cake </h3>
+        <span id="price7">$4.50</span>
+    </div> 
+</div>
+</div>
+<div class="container">
+    <div class="foodCategories">
+
+        <img src="brownie.png">
+        <center>
+        <button class="addToCart" id="addToCart8">  <i class="fa fa-shopping-cart"></i> Add to Cart</button>
+        </center>
+        <div class="desc">
+        <span>Brownie</span>
+        <h3>Salted Caramel Brownie</h3>
+        <span id="price8">$5.50</span>
+    </div> 
+</div>
+</div>
+<div class="container">
+    <div class="foodCategories">
+
+        <img src="panna.png">
+        <center>
+        <button  class="addToCart" id="addToCart9">  <i class="fa fa-shopping-cart"></i> Add to Cart</button>
+        </center>
+        <div class="desc">
+        <span>Panna Cotta</span>
+        <h3>Vanillia Panna Cotta </h3>
+        <span id="price9">$6.50</span>
+    </div> 
+</div>
+</div>
+
+    </div>
+
+    <div class="cartOrder">
+    <h2>Order Summary</h2>
+    <ul class="selectedItem"></ul>
+    <div class="total">
+       <span>Total: </span> 
+       <span id="selectedPrice">$0.00</span>
+    </div>
+    <button id="confirmBtn" class="confirm">Confirm Order</button>
+    </div>
+   
+</div>
+
+    <div id="orderModal" class="modal">
+  <div class="modal-content">
+    <span class="closeBtn">&times;</span>
+    <h2>Order Summary</h2>
+    <div id="orderDetails"></div>
+    <div class="modal-total">
+      <strong>Total: </strong><span id="modalTotal"></span>
+    </div>
+    <button id="confirmOrderBtn" class="confirm">Confirm </button>
+    <button id="cancelOrderBtn" class="cancel">Cancel </button>
+  </div>
+</div>
+    <script src="Desserts.js"></script>
+
+</body>
+

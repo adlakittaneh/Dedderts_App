@@ -1,0 +1,230 @@
+body{
+      margin: 0;
+     height: 100vh;
+    background: linear-gradient(to top, #8D8888,#f5f5f5 , #f5f5f5, #8D8888);
+     font-family: "Story Script", sans-serif;
+}
+.header{
+
+    margin-top: 50px;
+    margin-left: 50px;
+    color: brown;
+}
+img:hover{
+   box-shadow: 0 8px 25px rgba(11, 10, 10, 0.5);
+   border-radius: 50px;
+}
+img{
+   box-shadow: 0 8px 25px rgba(244, 243, 243, 0.5);
+   border-radius: 50px;
+   height: 60%;
+   width: 90%;
+   padding: 10px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+    justify-content: center;
+}
+.container {
+display: flex;
+flex-direction: column;
+width: 220px;
+height: 450px; 
+}
+.foodCategories{
+
+    background: rgba(252, 252, 252, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(246, 246, 246, 0.5);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 10px;
+    width: 300px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+     color: brown;
+}
+.foodCategories:hover{
+       box-shadow: 0 8px 25px rgba(11, 10, 10, 0.5);
+    transition: all 0.3 ease;
+
+}
+.addToCart{
+   box-shadow: 0 8px 25px rgba(11, 10, 10, 0.5);
+   border-radius: 50px;
+   border: none;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color:  rgba(252, 252, 252, 0.1);;
+   color:brown;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.3 ease;
+    width: 50%;
+    margin: 10px;
+   
+}
+.addToCart:hover {
+   background-color: brown;
+   color: white;
+}
+.desc{
+    text-align: left;
+    color:rgba(11, 10, 10, 0.5)
+}
+#price{
+    color:brown;
+    font-weight: bold;
+}
+.layout{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+    padding: 20px;
+}
+.cartOrder{
+    background:  rgba(252, 252, 252, 0.1);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  height: fit-content;
+  position: sticky;
+  top: 20px; 
+}
+.cartOrder h2 {
+  color: brown;
+  margin-bottom: 15px;
+}
+.cacartOrderrt ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px 0;
+}
+.cartOrder li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #333;
+}
+.cartOrder .total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: brown;
+}
+.cartOrder .confirm {
+  background: brown;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  width: 100%;
+  cursor: pointer;
+  font-weight: bold;
+}
+.cartOrder .confirm:hover {
+  background: #8b3a3a;
+}
+li button {
+  border: none;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  color: brown;
+}
+li button:hover {
+  border: none;
+  background: brown;
+  border-radius: 50%;
+  cursor: pointer;
+  color: white;
+
+}
+
+
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 10% auto;
+  width: 400px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.closeBtn {
+  float: right;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  color: brown;
+}
+
+.closeBtn:hover {
+  color: darkred;
+}
+
+.modal-total {
+  margin-top: 15px;
+  font-weight: bold;
+  color: brown;
+}
+
+.confirm {
+  box-shadow: 0 8px 25px rgba(11, 10, 10, 0.5);
+  background: brown;
+  color: white;
+  padding: 10px;
+  border: none;
+ border-radius: 50px;
+   margin: 10px 5px;
+  cursor: pointer;
+}
+
+.cancel {
+box-shadow: 0 8px 25px rgba(11, 10, 10, 0.5);
+  background: brown;
+  color: white;
+  padding: 10px;
+  border: none;
+ border-radius: 50px;
+   margin: 10px 5px;
+  cursor: pointer;
+  
+}
+.confirm:hover{
+  box-shadow: 0 8px 25px rgba(11, 10, 10, 0.5);
+  background: white;
+  color: brown;
+  
+}
+
+.cancel:hover{
+box-shadow: 0 8px 25px rgba(11, 10, 10, 0.5);
+  background: white;
+  color: brown;
+ 
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
